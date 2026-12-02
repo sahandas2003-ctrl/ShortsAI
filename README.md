@@ -1,4 +1,4 @@
-# ShortsAI
+﻿# ShortsAI
 
 **Analyse. Create. Review.**
 
@@ -57,11 +57,11 @@ Our long-term goal is to build a reusable, provider-independent workflow that ca
 ### 1. Clone the repository
 
 ```powershell
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/sahandas2003-ctrl/ShortsAI.git
 cd ShortsAI
 ```
 
-Replace `YOUR_REPOSITORY_URL` with the repository URL after publication.
+
 
 ### 2. Create a virtual environment
 
